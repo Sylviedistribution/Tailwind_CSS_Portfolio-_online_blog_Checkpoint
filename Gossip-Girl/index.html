@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gossip Girl Blog - Secrets et VIP NYC</title>
+    <link rel="stylesheet" href="/css/app.css" />
+    <link rel="icon" type="image/png" href="/favicon/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon/favicon.ico" />
+  
+    <!-- Font Awesome pour les icônes sociales -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+    <style>
+        /* Typo personnalisée pour un look classe */
+        body {
+            font-family: 'Playfair Display', serif;
+            background-color: #121212;
+            color: #eee;
+        }
+
+        a:hover {
+            color: #facc15;
+            /* doré vif */
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body class="min-h-screen flex flex-col">
+
+    <!-- HEADER -->
+    <header class="bg-black bg-opacity-90 sticky top-0 z-50 shadow-md">
+        <div class="max-w-7xl mx-auto flex justify-between items-center py-4 px-6">
+            <h1 class="text-3xl font-bold tracking-widest text-yellow-100 cursor-pointer select-none">GOSSIP GIRL</h1>
+            <nav>
+                <span id="menuIcon" class="md:hidden text-yellow-100 text-2xl cursor-pointer">
+                    <i class="fas fa-bars"></i>
+                </span>
+                <ul id="menu"
+                    class="hidden absolute md:flex md:relative right-5 gap-6 uppercase text-sm font-semibold tracking-wider">
+                    <li><a href="#hero" class="transition-colors duration-300 hover:text-yellow-100">Accueil</a></li>
+                    <li><a href="#secrets" class="transition-colors duration-300 hover:text-yellow-100">Secrets</a></li>
+                    <li><a href="#vip" class="transition-colors duration-300 hover:text-yellow-100">VIP</a></li>
+                    <li><a href="#contact" class="transition-colors duration-300 hover:text-yellow-100">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="relative h-[500px] bg-cover bg-center flex items-center justify-center text-center px-6"
+        style="background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1470&q=80');">
+        <div class="bg-black bg-opacity-60 p-10 rounded-lg max-w-3xl">
+            <h2 class="text-5xl font-extrabold text-yellow-100 mb-4 drop-shadow-lg">Bienvenue dans l'univers de Gossip
+                Girl</h2>
+            <p class="text-gray-300 text-lg leading-relaxed max-w-xl mx-auto">
+                Le blog qui dévoile les secrets les mieux gardés de Manhattan. Rumeurs, scandales, et la vie VIP de la
+                haute société new-yorkaise.
+            </p>
+        </div>
+    </section>
+
+    <!-- FEATURED POSTS -->
+    <section id="secrets" class="max-w-7xl mx-auto py-12 px-6">
+        <h3 class="text-4xl font-bold text-yellow-100 mb-8 text-center">Articles en Vedette</h3>
+        <div class="grid md:grid-cols-3 gap-8">
+            <!-- Post Card 1 -->
+            <article
+                class="bg-gray-900 rounded-lg overflow-hidden shadow-lg hover:shadow-yellow-100 transition-shadow duration-300 cursor-pointer">
+                <img src="https://offloadmedia.feverup.com/secretnyc.co/wp-content/uploads/2022/10/04142512/12-02-23_%40KunaFestival_%40HouseOfYesNYC_%40offbrandproject_by%40ZachDilgard-24-1024x683.jpg"
+                    alt="Manhattan Nightlife" class="w-full h-48 object-cover" />
+                <div class="p-6">
+                    <h4 class="text-2xl font-semibold text-yellow-200 mb-3">Les nuits secrètes de Manhattan</h4>
+                    <p class="text-gray-100 mb-4">
+                        Plongée dans les clubs privés et soirées exclusives où les VIP partagent leurs secrets...
+                    </p>
+                    <a href="#" class="text-yellow-100 hover:underline font-semibold">Lire la suite →</a>
+                </div>
+            </article>
+            <!-- Post Card 2 -->
+            <article
+                class="bg-gray-900 rounded-lg overflow-hidden shadow-lg hover:shadow-yellow-100 transition-shadow duration-300 cursor-pointer">
+                <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80"
+                    alt="Fashion Runway" class="w-full h-48 object-cover" />
+                <div class="p-6">
+                    <h4 class="text-2xl font-semibold text-yellow-200 mb-3">Mode et scandales sur la 5ème Avenue</h4>
+                    <p class="text-gray-100 mb-4">
+                        Les dessous des défilés les plus chics et des histoires que personne n’ose raconter.
+                    </p>
+                    <a href="#" class="text-yellow-100 hover:underline font-semibold">Lire la suite →</a>
+                </div>
+            </article>
+            <!-- Post Card 3 -->
+            <article
+                class="bg-gray-900 rounded-lg overflow-hidden shadow-lg hover:shadow-yellow-100 transition-shadow duration-300 cursor-pointer">
+                <img src="https://thumbs.dreamstime.com/z/r%C3%A9union-d-affaires-secr%C3%A8te-10544196.jpg?ct=jpeg"
+                    alt="Secret Meeting" class="w-full h-48 object-cover" />
+                <div class="p-6">
+                    <h4 class="text-2xl font-semibold text-yellow-200 mb-3">Les réunions secrètes des élites</h4>
+                    <p class="text-gray-100 mb-4">
+                        Découvrez où se trament les affaires cachées des familles les plus influentes.
+                    </p>
+                    <a href="#" class="text-yellow-100 hover:underline font-semibold">Lire la suite →</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- CATEGORY SECTION -->
+    <section id="vip" class="bg-black bg-opacity-80 py-10 px-6">
+        <h3 class="text-3xl font-bold text-yellow-100 mb-6 text-center">Catégories VIP</h3>
+        <div class="flex flex-wrap justify-center gap-4 max-w-4xl mx-auto">
+            <span
+                class="bg-yellow-100 text-black px-5 py-2 rounded-full uppercase tracking-widest font-semibold cursor-pointer hover:bg-yellow-200 transition-colors">Scandales</span>
+            <span
+                class="bg-yellow-100 text-black px-5 py-2 rounded-full uppercase tracking-widest font-semibold cursor-pointer hover:bg-yellow-200 transition-colors">Mode</span>
+            <span
+                class="bg-yellow-100 text-black px-5 py-2 rounded-full uppercase tracking-widest font-semibold cursor-pointer hover:bg-yellow-200 transition-colors">Événements</span>
+            <span
+                class="bg-yellow-100 text-black px-5 py-2 rounded-full uppercase tracking-widest font-semibold cursor-pointer hover:bg-yellow-200 transition-colors">Secrets</span>
+            <span
+                class="bg-yellow-100 text-black px-5 py-2 rounded-full uppercase tracking-widest font-semibold cursor-pointer hover:bg-yellow-200 transition-colors">Rumeurs</span>
+        </div>
+    </section>
+
+    <!-- RECENT POSTS -->
+    <section class="max-w-5xl mx-auto py-12 px-6">
+        <h3 class="text-3xl font-bold text-yellow-100 mb-8 text-center">Articles récents</h3>
+        <ul class="divide-y divide-gray-700 max-w-3xl mx-auto">
+            <li class="py-4 flex justify-between items-center">
+                <a href="#" class="text-lg font-semibold hover:text-yellow-100">Secrets de tournage révélés</a>
+                <span class="text-sm text-gray-500">22 Juillet 2025</span>
+            </li>
+            <li class="py-4 flex justify-between items-center">
+                <a href="#" class="text-lg font-semibold hover:text-yellow-100">La vie privée des stars</a>
+                <span class="text-sm text-gray-500">19 Juillet 2025</span>
+            </li>
+            <li class="py-4 flex justify-between items-center">
+                <a href="#" class="text-lg font-semibold hover:text-yellow-100">Scandales financiers à Wall Street</a>
+                <span class="text-sm text-gray-500">16 Juillet 2025</span>
+            </li>
+        </ul>
+    </section>
+
+    <!-- NEWSLETTER SUBSCRIPTION FORM -->
+    <section id="contact" class="bg-yellow-100 py-12 px-6 text-center rounded-t-lg">
+        <h3 class="text-3xl font-bold mb-6 text-black">Inscrivez-vous à la newsletter</h3>
+        <form class="max-w-xl mx-auto flex flex-col sm:flex-row gap-4 justify-center"
+            onsubmit="event.preventDefault(); alert('Merci pour votre inscription !');">
+            <input type="email" placeholder="Votre email" required
+                class="flex-1 p-3 rounded-md focus:outline-none focus:ring-4 focus:ring-black" />
+            <button type="submit"
+                class="bg-black text-yellow-100 px-6 py-3 rounded-md font-semibold hover:bg-gray-900 transition-colors">
+                S'inscrire
+            </button>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black bg-opacity-90 text-gray-100 py-8 mt-auto">
+        <div class="max-w-6xl mx-auto flex flex-col sm:flex-row justify-between items-center px-6 gap-4">
+            <p class="text-sm">&copy; 2025 Gossip Girl Blog. Tous droits réservés.</p>
+            <div class="flex space-x-6 text-yellow-100 text-2xl">
+                <a href="#" class="hover:text-yellow-200"><i class="fab fa-facebook-square"></i></a>
+                <a href="#" class="hover:text-yellow-200"><i class="fab fa-twitter-square"></i></a>
+                <a href="#" class="hover:text-yellow-200"><i class="fab fa-instagram-square"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const menuIcon = document.getElementById('menuIcon');
+        const menu = document.getElementById('menu');
+
+        menuIcon.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+            menu.classList.toggle('flex');
+            menu.classList.toggle('flex-col'); // Pour affichage en colonne sur mobile
+            menu.classList.toggle('gap-4');    // Ajoute un peu d'espacement
+        });
+    </script>
+</body>
+
+</html>

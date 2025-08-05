@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  h1 {
+    @apply font-bold text-2xl text-indigo-600;
+  }
+
+  h2 {
+    @apply font-bold text-xl;
+  }
+
+  h3 {
+    @apply font-bold text-lg;
+  }
+
+  h4 {
+    @apply text-lg;
+  }
+
+  li {
+    @apply space-x-24
+  }
+}
+
+@layer components {
+  .carousel-img {
+    height: 350px;
+    /* ajustable */
+    width: 100%;
+    object-fit: fill;
+  }
+  i{
+    font-size: 30px;
+  }
+}

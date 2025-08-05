@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio - Sylvestre</title>
+  <link rel="stylesheet" href="/css/app.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body class="bg-gray-100 text-gray-800 font-sans">
+
+  <!-- HEADER -->
+  <header class="bg-slate-800 shadow-md fixed top-0 left-0 right-0 z-50">
+    <div class="container mx-auto flex justify-between py-3 px-6">
+      <h1 class="">Sylvestre</h1>
+      <!-- Bouton menu mobile -->
+      <span id="menuIcon" class="md:hidden text-indigo-100 text-2xl cursor-pointer">
+        <i class="fas fa-bars"></i>
+      </span>
+      <nav id="menu"
+        class="hidden gap-4 absolute top-full right-4 bg-slate-800 p-4 rounded shadow-md md:static md:flex md:flex-row md:gap-10 md:p-0 md:bg-transparent md:shadow-none">
+        <a href="#home" class="text-white hover:text-indigo-600 hover:underline">Home</a>
+        <a href="#projects" class="text-white hover:text-indigo-600 hover:underline">Projects</a>
+        <a href="#skills" class="text-white hover:text-indigo-600 hover:underline">Skills</a>
+        <a href="#contact" class="text-white hover:text-indigo-600 hover:underline">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="h-screen bg-cover bg-center flex items-center justify-center"
+    style="background-image: url('/img/hero.png');">
+    <div class="text-center px-4">
+      <h2 class="text-4xl md:text-6xl font-bold text-white mb-4">Hello, I'm Sylvestre</h2>
+      <p class="text-white text-xl md:text-2xl">Fullstack Developer | Crafting Clean Code & Smart UI</p>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="py-16 bg-gray-50">
+    <section id="projects" class="container mx-auto px-4 py-10">
+      <div class="text-center mb-8">
+        <h2 class="text-3xl font-bold">Discover Our Offers</h2>
+        <p class="text-gray-600 mt-2">Explore destinations, tours, and hear from our happy travelers.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Carousel 1: Angy Spice -->
+        <div class="w-full">
+          <div class="relative w-full" data-carousel="slide">
+            <div class="relative h-56 overflow-hidden rounded-lg md:h-80">
+              <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                <img src="img/Angy-spice1.png" class="carousel-img" alt="Angy Spice 1">
+              </div>
+              <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                <img src="img/Angy-spice2.png" class="carousel-img" alt="Angy Spice 2">
+              </div>
+              <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                <img src="img/Angy-spice3.png" class="carousel-img" alt="Angy Spice 3">
+              </div>
+              <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                <img src="img/Angy-spice5.png" class="carousel-img" alt="Angy Spice 3">
+              </div>
+            </div>
+            <div class="mt-4 text-center">
+              <h5 class="text-xl font-semibold">Angy Spice</h5>
+              <p class="text-sm text-gray-500">Un site web vitrine de spécialités culinaires revisitées.</p>
+              <a href="https://sylviedistribution.github.io/Angy-Spice/"
+                class="text-indigo-600 underline block mt-2">Voir le projet</a>
+
+              <!-- Dropdown comment -->
+              <div class="mt-2">
+                <button id="dropdownAngyButton" data-dropdown-toggle="dropdownAngy"
+                  class="text-white bg-indigo-600 hover:bg-indigo-700 focus:ring-4 focus:outline-none font-medium rounded-lg text-sm px-4 py-2 text-center inline-flex items-center"
+                  type="button">
+                  Commentaires
+                  <svg class="w-4 h-4 ms-2" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                  </svg>
+                </button>
+                <div id="dropdownAngy"
+                  class="z-100 hidden bg-white divide-y divide-gray-100 rounded-lg shadow w-44 dark:bg-gray-700">
+                  <ul class="py-2 text-sm text-gray-700 dark:text-gray-200">
+                    <li><span class="block px-4 py-2"> Belle harmonie des couleurs</span></li>
+                    <li><span class="block px-4 py-2"> Responsive et clair</span></li>
+                    <li><span class="block px-4 py-2"> Manque un panier fonctionnel</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Carousel 2: CSS Project -->
+        <div class="w-full">
+          <div class="relative w-full" data-carousel="slide">
+            <div class="relative h-56 overflow-hidden rounded-lg md:h-80">
+              <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                <img src="/img/Portfolio1.png" class="carousel-img" alt="CSS Project">
+              </div>
+              <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                <img src="/img/Portfolio2.png" class="carousel-img" alt="CSS Code">
+              </div>
+              <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                <img src="/img/Portfolio3.png" class="carousel-img" alt="CSS Code">
+              </div>
+              <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                <img src="/img/Portfolio4.png" class="carousel-img" alt="CSS Code">
+              </div>
+              <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                <img src="/img/Portfolio5.png" class="carousel-img" alt="CSS Code">
+              </div>
+            </div>
+            <div class="mt-4 text-center">
+              <h5 class="text-xl font-semibold">CSS Portfolio</h5>
+              <p class="text-sm text-gray-500">Projet CSS pur axé sur le positionnement, la mise en forme, et la
+                responsivité.</p>
+              <a href="https://sylviedistribution.github.io/CSS-Project/"
+                class="text-indigo-600 underline block mt-2">Voir le projet</a>
+
+              <!-- Dropdown comment -->
+              <div class="mt-2">
+                <button id="dropdownCssButton" data-dropdown-toggle="dropdownCss"
+                  class="text-white bg-indigo-600 hover:bg-indigo-700 focus:ring-4 focus:outline-none font-medium rounded-lg text-sm px-4 py-2 text-center inline-flex items-center"
+                  type="button">
+                  Commentaires
+                  <svg class="w-4 h-4 ms-2" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                  </svg>
+                </button>
+                <div id="dropdownCss"
+                  class="z-10 hidden bg-white divide-y divide-gray-100 rounded-lg shadow w-44 dark:bg-gray-700">
+                  <ul class="py-2 text-sm text-gray-700 dark:text-gray-200">
+                    <li><span class="block px-4 py-2">+ Bien structuré</span></li>
+                    <li><span class="block px-4 py-2">+ Utilisation pertinente des flex/grid</span></li>
+                    <li><span class="block px-4 py-2">- Design un peu basique</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carousel 3: Checkpoint Store -->
+        <div class="w-full">
+          <div class="relative w-full" data-carousel="slide">
+            <div class="relative h-56 overflow-hidden rounded-lg md:h-80">
+              <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                <img src="/img/Nintendo1.png" class="carousel-img" alt="Store Landing">
+              </div>
+              <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                <img src="/img/Nintendo2.png" class="carousel-img" alt="E-commerce">
+              </div>
+              <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                <img src="/img/Nintendo3.png" class="carousel-img" alt="E-commerce">
+              </div>
+              <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                <img src="/img/Nintendo4.png" class="carousel-img" alt="E-commerce">
+              </div>
+              <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                <img src="/img/Nintendo5.png" class="carousel-img" alt="E-commerce">
+              </div>
+            </div>
+
+            <div class="mt-4 text-center">
+              <h5 class="text-xl font-semibold">Responsive Store</h5>
+              <p class="text-sm text-gray-500">Une landing page responsive pour un magasin virtuel moderne.</p>
+              <a href="https://sylviedistribution.github.io/Checkpoint-Responsive-Store-Landing-Page-Design/"
+                class="text-indigo-600 underline block mt-2">Voir le projet</a>
+
+              <!-- Dropdown comment -->
+              <div class="mt-2">
+                <button id="dropdownStoreButton" data-dropdown-toggle="dropdownStore"
+                  class="text-white bg-indigo-600 hover:bg-indigo-700 focus:ring-4 focus:outline-none font-medium rounded-lg text-sm px-4 py-2 text-center inline-flex items-center"
+                  type="button">
+                  Commentaires
+                  <svg class="w-4 h-4 ms-2" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                  </svg>
+                </button>
+                <div id="dropdownStore"
+                  class="z-10 hidden bg-white divide-y divide-gray-100 rounded-lg shadow w-44 dark:bg-gray-700">
+                  <ul class="py-2 text-sm text-gray-700 dark:text-gray-200">
+                    <li><span class="block px-4 py-2">Excellent usage des media queries</span></li>
+                    <li><span class="block px-4 py-2">Bonne hiérarchie visuelle</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <div id="skills" class="container mx-auto px-6">
+      <h3 class="text-3xl font-semibold text-center text-indigo-600 mb-12">Skills</h3>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+        <div class="bg-gray-100 p-6 rounded shadow">HTML/CSS</div>
+        <div class="bg-gray-100 p-6 rounded shadow">Bootstrap / Tailwind</div>
+        <div class="bg-gray-100 p-6 rounded shadow">JavaScript / React</div>
+        <div class="bg-gray-100 p-6 rounded shadow">Laravel / JAVA Spingboot</div>
+        <!-- Cinquième élément centré -->
+        <div class="md:col-span-4 flex justify-center">
+          <div class="bg-gray-100 p-6 rounded shadow w-full md:w-1/4">MySQL / MONGODB</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-16 bg-white">
+    <div class="container mx-auto px-6 max-w-2xl">
+      <h3 class="text-3xl font-semibold text-center text-indigo-600 mb-12">Contact Me</h3>
+      <form class="space-y-6">
+        <div>
+          <label class="block mb-2 font-medium">Name</label>
+          <input type="text"
+            class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+        </div>
+        <div>
+          <label class="block mb-2 font-medium">Email</label>
+          <input type="email"
+            class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+        </div>
+        <div>
+          <label class="block mb-2 font-medium">Message</label>
+          <textarea rows="5"
+            class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
+        </div>
+        <button type="submit" class="bg-indigo-600 text-white px-6 py-2 rounded hover:bg-indigo-700">Send
+          Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-900 text-white py-6 mt-10">
+    <div class="container mx-auto text-center">
+      <div class="flex justify-center mb-4 space-x-4">
+        <i class="fab fa-github"></i><a href="https://github.com/Sylviedistribution"
+          class="hover:text-indigo-400">GitHub</a>
+        <a href="https://www.linkedin.com/in/sylvestre-ibombo-gakosso-568510220/"
+          class="hover:text-indigo-400">LinkedIn</a> <i class="fab fa-linkedin"></i>
+      </div>
+      <p class="text-sm">&copy; 2025 Sylvestre. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="/js/app.js"></script>
+  <script src="https://unpkg.com/flowbite@latest/dist/flowbite.min.js"></script>
+
+</body>
+
+</html>
